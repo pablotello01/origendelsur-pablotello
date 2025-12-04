@@ -1,0 +1,82 @@
+:root {
+  --bs-body-bg: #ffffff;
+  --bs-body-color: #111827;
+
+  --bs-border-color: #e5e7eb;
+
+  --bs-secondary-color: #6b7280;
+  --bs-secondary-bg: #f4f4f5;
+
+  --bs-primary: #0f766e;
+
+  --bs-body-font-family: "Crimson Text", serif;
+}
+
+.body {
+  font-family: var(--bs-body-font-family);
+}
+
+/* Header blur */
+.header-blur {
+  backdrop-filter: blur(8px);
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Hero */
+.hero {
+  height: 85vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-carousel {
+  position: absolute;
+}
+
+.hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(244, 244, 245, 0.5), #ffffff);
+  z-index: 0;
+}
+
+/* Product Card */
+.product-card img {
+  transition: transform 0.4s;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.product-card:hover .product-name {
+  color: var(--bs-primary);
+}
+
+/* Artesanía Section */
+.artisan-section {
+  background: rgba(244, 244, 245, 0.5);
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+.transition {
+  transition: all 0.25s ease;
+}
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Footer */
+footer a {
+  text-decoration: none;
+  color: var(--bs-secondary-color);
+}
+
+footer a:hover {
+  color: var(--bs-body-color);
+}

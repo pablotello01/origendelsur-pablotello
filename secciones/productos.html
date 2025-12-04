@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Origen Del Sur - Productos</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- ========== FONTS ========== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="border-bottom header-blur fixed-top py-2">
+      <nav class="navbar navbar-expand-md container">
+        <a class="navbar-brand fs-4 fw-semibold" href="/">Origen del Sur</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto gap-3">
+            <li class="nav-item">
+              <a class="nav-link" href="/">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/secciones/productos.html">Productos</a>
+            </li>
+          </ul>
+
+          <button class="btn ms-3">🛍️</button>
+        </div>
+      </nav>
+    </header>
+
+    <div style="height: 70px"></div>
+    <!-- Spacer por header fijo -->
+
+    <main class="flex-grow-1">
+      <div class="container py-5">
+        <!-- Título -->
+        <div class="mb-5">
+          <h1 class="display-4 fw-semibold mb-3">Nuestros productos</h1>
+          <p class="lead text-muted" style="max-width: 600px">
+            Explorá nuestra colección completa de mates, bombillas y yerba
+            artesanal
+          </p>
+        </div>
+
+        <!-- Grid de productos -->
+        <div class="row g-4">
+          <!-- Producto (duplicar desde backend) -->
+          <div class="product-card col-12 col-sm-6 col-lg-4 col-xl-3">
+            <a
+              href="/secciones/detalle-producto.html?id=1"
+              class="text-decoration-none text-dark"
+            >
+              <div
+                class="card border-1 rounded-1 h-100 shadow-sm hover-shadow transition"
+              >
+                <!-- Imagen -->
+                <div class="ratio ratio-1x1 bg-light overflow-hidden">
+                  <img
+                    src="/multimedia/fabricacion2.jpeg"
+                    alt="Mate Imperial de calabaza"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+
+                <!-- Info -->
+                <div class="card-body">
+                  <p class="text-uppercase small text-muted mb-2">mate</p>
+                  <h3 class="product-name h6 mb-2">
+                    Mate Imperial de Calabaza
+                  </h3>
+
+                  <p class="small text-muted mb-3" style="min-height: 3rem">
+                    Mate tradicional de calabaza curada, con virola de alpaca y
+                    base de madera.
+                  </p>
+
+                  <p class="fs-5 fw-semibold">$8.500</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="product-card col-12 col-sm-6 col-lg-4 col-xl-3">
+            <a
+              href="/secciones/detalle-producto.html?id=2"
+              class="text-decoration-none text-dark"
+            >
+              <div
+                class="card border-1 rounded-1 h-100 shadow-sm hover-shadow transition"
+              >
+                <!-- Imagen -->
+                <div class="ratio ratio-1x1 bg-light overflow-hidden">
+                  <img
+                    src="/multimedia/fotoproducto2.jpeg"
+                    alt="Nombre del producto"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+
+                <!-- Info -->
+                <div class="card-body">
+                  <p class="text-uppercase small text-muted mb-2">mate</p>
+                  <h3 class="product-name h6 mb-2">
+                    Mate de Algarrobo Premium
+                  </h3>
+
+                  <p class="small text-muted mb-3" style="min-height: 3rem">
+                    Mate tallado a mano en madera de algarrobo argentino.
+                  </p>
+
+                  <p class="fs-5 fw-semibold">$12.000</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="product-card col-12 col-sm-6 col-lg-4 col-xl-3">
+            <a
+              href="/secciones/detalle-producto.html?id=3"
+              class="text-decoration-none text-dark"
+            >
+              <div
+                class="card border-1 rounded-1 h-100 shadow-sm hover-shadow transition"
+              >
+                <!-- Imagen -->
+                <div class="ratio ratio-1x1 bg-light overflow-hidden">
+                  <img
+                    src="/multimedia/fotoproducto1.jpeg"
+                    alt="Nombre del producto"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+
+                <!-- Info -->
+                <div class="card-body">
+                  <p class="text-uppercase small text-muted mb-2">bombilla</p>
+                  <h3 class="product-name h6 mb-2">
+                    Bombilla de Alpaca Clasica
+                  </h3>
+
+                  <p class="small text-muted mb-3" style="min-height: 3rem">
+                    Bombilla tradicional de alpaca con filtro desmontable.
+                    Diseño clásico y duradero.
+                  </p>
+
+                  <p class="fs-5 fw-semibold">$3.500</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="product-card col-12 col-sm-6 col-lg-4 col-xl-3">
+            <a
+              href="/secciones/detalle-producto.html?id=4"
+              class="text-decoration-none text-dark"
+            >
+              <div
+                class="card border-1 rounded-1 h-100 shadow-sm hover-shadow transition"
+              >
+                <!-- Imagen -->
+                <div class="ratio ratio-1x1 bg-light overflow-hidden">
+                  <img
+                    src="/multimedia/yerba1.jpeg"
+                    alt="Nombre del producto"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+
+                <!-- Info -->
+                <div class="card-body">
+                  <p class="text-uppercase small text-muted mb-2">Yerba</p>
+                  <h3 class="product-name h6 mb-2">Yerba Mate Organica 1kg</h3>
+
+                  <p class="small text-muted mb-3" style="min-height: 3rem">
+                    Yerba mate orgánica con palo, cultivada de forma
+                    sustentable. Sabor suave y equilibrado.
+                  </p>
+
+                  <p class="fs-5 fw-semibold">$4.200</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="product-card col-12 col-sm-6 col-lg-4 col-xl-3">
+            <a
+              href="/secciones/detalle-producto.html?id=5"
+              class="text-decoration-none text-dark"
+            >
+              <div
+                class="card border-1 rounded-1 h-100 shadow-sm hover-shadow transition"
+              >
+                <!-- Imagen -->
+                <div class="ratio ratio-1x1 bg-light overflow-hidden">
+                  <img
+                    src="/multimedia/mateproducto.jpeg"
+                    alt="Nombre del producto"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+
+                <!-- Info -->
+                <div class="card-body">
+                  <p class="text-uppercase small text-muted mb-2">mate</p>
+                  <h3 class="product-name h6 mb-2">Mate Camionero de Cuero</h3>
+
+                  <p class="small text-muted mb-3" style="min-height: 3rem">
+                    Mate forrado en cuero vacuno con detalles artesanales.
+                    Perfecto para llevar a todos lados.
+                  </p>
+
+                  <p class="fs-5 fw-semibold">$9.500</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="product-card col-12 col-sm-6 col-lg-4 col-xl-3">
+            <a
+              href="/secciones/detalle-producto.html?id=6"
+              class="text-decoration-none text-dark"
+            >
+              <div
+                class="card border-1 rounded-1 h-100 shadow-sm hover-shadow transition"
+              >
+                <!-- Imagen -->
+                <div class="ratio ratio-1x1 bg-light overflow-hidden">
+                  <img
+                    src="/multimedia/bombilla.jpeg"
+                    alt="Nombre del producto"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+
+                <!-- Info -->
+                <div class="card-body">
+                  <p class="text-uppercase small text-muted mb-2">bombilla</p>
+                  <h3 class="product-name h6 mb-2">Bombilla Pico de Loro</h3>
+
+                  <p class="small text-muted mb-3" style="min-height: 3rem">
+                    Bombilla de acero inoxidable con diseño pico de loro. Filtro
+                    especial anti-obstrucción.
+                  </p>
+
+                  <p class="fs-5 fw-semibold">$4.500</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="product-card col-12 col-sm-6 col-lg-4 col-xl-3">
+            <a
+              href="/secciones/detalle-producto.html?id=7"
+              class="text-decoration-none text-dark"
+            >
+              <div
+                class="card border-1 rounded-1 h-100 shadow-sm hover-shadow transition"
+              >
+                <!-- Imagen -->
+                <div class="ratio ratio-1x1 bg-light overflow-hidden">
+                  <img
+                    src="/multimedia/yerba2.jpeg"
+                    alt="Nombre del producto"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+
+                <!-- Info -->
+                <div class="card-body">
+                  <p class="text-uppercase small text-muted mb-2">yerba</p>
+                  <h3 class="product-name h6 mb-2">Yerba Mate Serrana 500g</h3>
+
+                  <p class="small text-muted mb-3" style="min-height: 3rem">
+                    Yerba mate de las sierras argentinas, estacionada
+                    naturalmente. Sabor intenso y aromático.
+                  </p>
+
+                  <p class="fs-5 fw-semibold">$2.800</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="product-card col-12 col-sm-6 col-lg-4 col-xl-3">
+            <a
+              href="/secciones/detalle-producto.html?id=8"
+              class="text-decoration-none text-dark"
+            >
+              <div
+                class="card border-1 rounded-1 h-100 shadow-sm hover-shadow transition"
+              >
+                <!-- Imagen -->
+                <div class="ratio ratio-1x1 bg-light overflow-hidden">
+                  <img
+                    src="/multimedia/mateceramica.jpeg"
+                    alt="Nombre del producto"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+
+                <!-- Info -->
+                <div class="card-body">
+                  <p class="text-uppercase small text-muted mb-2">mate</p>
+                  <h3 class="product-name h6 mb-2">
+                    Mate de Ceramica Esmaltada
+                  </h3>
+
+                  <p class="small text-muted mb-3" style="min-height: 3rem">
+                    Mate de cerámica con esmalte artesanal. Diseño moderno que
+                    mantiene la temperatura ideal.
+                  </p>
+
+                  <p class="fs-5 fw-semibold">$7.500</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <!-- Fin producto -->
+        </div>
+      </div>
+    </main>
+    <!-- ========== FOOTER ========== -->
+    <footer class="border-top mt-5 py-5">
+      <div class="container">
+        <div class="row g-4 mb-4">
+          <div class="col-md-3">
+            <h4 class="serif h5 mb-3">Origen del Sur</h4>
+            <p class="text-secondary small">
+              Productos artesanales de la más alta calidad para disfrutar del
+              mate tradicional argentino.
+            </p>
+          </div>
+
+          <div class="col-md-3">
+            <h5 class="fw-semibold mb-3">Productos</h5>
+            <ul class="list-unstyled small text-secondary">
+              <li>Mates</li>
+              <li>Bombillas</li>
+              <li>Yerba</li>
+              <li>Accesorios</li>
+            </ul>
+          </div>
+
+          <div class="col-md-3">
+            <h5 class="fw-semibold mb-3">Información</h5>
+            <ul class="list-unstyled small text-secondary">
+              <li>Sobre nosotros</li>
+              <li>Envíos</li>
+              <li>Devoluciones</li>
+              <li>Contacto</li>
+            </ul>
+          </div>
+
+          <div class="col-md-3">
+            <h5 class="fw-semibold mb-3">Seguinos</h5>
+            <ul class="list-unstyled small text-secondary">
+              <li>
+                <a href="https://www.instagram.com/origendelsur_/">Instagram</a>
+              </li>
+              <li><a href="https://www.facebook.com/">Facebook</a></li>
+              <li>
+                <a href="https://www.whatsapp.com/?lang=es">WhatsApp</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-top pt-4 text-center small text-secondary">
+          Pablo Tello - Diseño Multimedial - Segundo cuatrimestre - 2025
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
